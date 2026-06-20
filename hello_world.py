@@ -1,0 +1,7 @@
+print("=======================================================")
+print("Hello world! I'm Nick Privalov.")
+print("I'm from Baltimore, MD originally, I lived briefly in the DMV area and in summer 2025 I moved to Charlotte, NC.")
+print("Professionally, I enjoy being a full-stack developer. I love the thrill of working through a problem through every level of a product's stack.")
+print("As a hobby when it comes to technology, it's hard to narrow down what I love the most. I've been working with computers since I was a little kid, and I've been building them for nearly 20 years (currently rocking a desktop with a custom liquid cooling loop).")
+print("I can't wait to sharpen my AI skills through this course, and it's a pleasure to be working alongside such bright minds!")
+print("=======================================================")
